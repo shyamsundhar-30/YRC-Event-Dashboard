@@ -23,3 +23,7 @@ server/uploads/*
 # OS files
 .DS_Store
 Thumbs.db
+
+# Tunnel binaries
+cloudflared.exe
+cloudflared
