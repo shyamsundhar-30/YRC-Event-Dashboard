@@ -54,3 +54,4 @@ You can log in immediately with any of the following pre-configured test account
 5. **Collection:** The volunteer marks pickup status as *Collected*.
 6. **Delivery & Confirmation:** The volunteer delivers to the NGO, and the NGO confirms receipt with feedback and ratings.
 7. **Tracking & Analytics:** All steps update in real time on the vertical tracker timeline and administrative dashboards.
+8. Developed and maintained by Shyam Sundhar J.
